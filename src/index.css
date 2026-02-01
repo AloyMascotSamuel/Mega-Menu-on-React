@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+
+@font-face {
+  font-family: 'Oracle';
+  font-style: normal;
+  font-weight: 300;
+  src: url('/fonts/Oracle-Regular.woff2') format('woff2'),
+       url('/fonts/Oracle-Regular.woff') format('woff');
+  font-display: swap;
+}
+
+/* Custom global styles can be added here */
+@theme {
+  --font-oracle: "Oracle", sans-serif;
+}
+
+body {
+  font-family: var(--font-oracle);
+}
+
